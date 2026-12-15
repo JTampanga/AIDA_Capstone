@@ -57,31 +57,36 @@ The dashboard uses an earlier saved model run with pesticide-specific decision t
 
 ## How to Run the Project
 
-Download or clone the repository. Python 3.12 is recommended.
+### Local setup
 
-Install the required libraries:
+1. Download [the project notebook](./Capstone_Saskatchewan_Pesticide_Prediction_Multilabel_Classification_Project.ipynb) and [Capstone_Data.zip](./Capstone_Data.zip).
+2. Extract the ZIP and place the notebook inside the extracted `Capstone_Data` folder, next to the CSV files.
+3. Open a terminal in that folder. Python 3.12 is recommended. Install the dependencies and start JupyterLab:
 
-`python -m pip install -r requirements.txt`
+```sh
+python -m pip install jupyterlab numpy pandas matplotlib scikit-learn
+python -m jupyterlab
+```
 
-Prepare the datasets:
+4. Open the notebook in JupyterLab and run the cells in order.
 
-`python prepare_data.py`
+### Google Colab
 
-Open the following notebook in Jupyter Notebook or Google Colab:
-
-`Capstone_Saskatchewan_Pesticide_Prediction_Multilabel_Classification.ipynb`
-
-For Google Colab, upload the notebook, `datasets.zip` and `prepare_data.py` into the runtime. Run the data preparation script before executing the remaining notebook cells.
+Open the same notebook in Colab. Extract the data ZIP and upload the CSV files directly into `/content` rather than leaving them inside a subfolder. Run the notebook cells in order.
 
 ## Interactive Dashboard
 
 The Streamlit dashboard allows users to estimate pesticide detection probabilities, explore historical monitoring records, visualize monitoring locations and examine model performance.
 
-To launch the dashboard, navigate to the dashboard folder and run:
+1. Inside the extracted `Capstone_Data` folder, find and extract `Saskatchewan_Pesticide_Dashboard_FINAL.zip`.
+2. Open a terminal in the resulting `Saskatchewan_Pesticide_Dashboard_Final` folder, where `app.py` and `requirements.txt` are located. Run:
 
-`python -m streamlit run app.py`
+```sh
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
 
-Open http://localhost:8501 in your browser.
+3. Open [localhost:8501](http://localhost:8501) in your browser.
 
 ## Limitations
 
